@@ -1,6 +1,6 @@
 # 💻 Tecnologias do Servidor
 
 ### <img src="https://humancoders-formations.s3.amazonaws.com/uploads/course/logo/14/thumb_bigger_formation-node-js.png" alt="Node.js" width="20px" align="center"> Node.js
-A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/en/), motor de Javascript baseado na Chrome V8 Engine.
+A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/en/), motor de Javascript criado com o Chrome V8 Javascript Engine.
 
 ### <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Node.js" width="20px" align="center"> Typescript
