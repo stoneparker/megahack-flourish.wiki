@@ -1,6 +1,6 @@
 # 💻 Tecnologias do Servidor
 
 ### <img src="https://humancoders-formations.s3.amazonaws.com/uploads/course/logo/14/thumb_bigger_formation-node-js.png" alt="Node.js" width="20px" align="center"> Node.js
-[Node.js](https://nodejs.org/en/)
+A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/en/).
 
 ### <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Node.js" width="20px" align="center"> Typescript
