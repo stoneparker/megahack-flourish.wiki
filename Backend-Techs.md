@@ -4,4 +4,5 @@
 A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/en/), motor de Javascript criado com o [Chrome's V8 Javascript Engine](https://v8.dev/).
 
 ### <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Node.js" width="20px" align="center"> Typescript
-O servidor será escrito em [Typescript](https://www.typescriptlang.org/), superconjunto de JavaScript desenvolvido pela Microsoft que adiciona tipagem e alguns outros recursos a linguagem
+O servidor será escrito em [Typescript](https://www.typescriptlang.org/), superconjunto de JavaScript desenvolvido pela Microsoft que adiciona tipagem e alguns outros recursos a linguagem.
+
