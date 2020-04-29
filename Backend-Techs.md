@@ -9,5 +9,5 @@ O servidor será escrito em [Typescript](https://www.typescriptlang.org/), super
 ### <img src="https://avatars3.githubusercontent.com/u/28507035?s=400&v=4" alt="NestJS" width="25px" align="center">  NestJS
 [NestJS](https://nestjs.com/) é um framework progressivo focado na construção de aplicações server-side.
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1200px-Postgresql_elephant.svg.png" alt="Postgresql" width="25px" align="center">  PostgreSQL
+### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1200px-Postgresql_elephant.svg.png" alt="Postgresql" width="27px" align="center">  PostgreSQL
 [PostgreSQL](https://www.postgresql.org/) é o banco de dados relacional open source mais avançado que temos no mercado atualmente
