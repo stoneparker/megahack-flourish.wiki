@@ -6,3 +6,5 @@ A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/e
 ### <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Node.js" width="25px" align="center"> Typescript
 O servidor será escrito em [Typescript](https://www.typescriptlang.org/), superconjunto de JavaScript desenvolvido pela Microsoft que adiciona tipagem e alguns outros recursos a linguagem.
 
+### <img src="https://avatars3.githubusercontent.com/u/28507035?s=400&v=4" alt="Node.js" width="25px" align="center">  NestJS
+O [NestJS](https://nestjs.com/) é um framework progressivo focado na construção de aplicações server-side.
