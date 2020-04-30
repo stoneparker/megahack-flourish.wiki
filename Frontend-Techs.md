@@ -8,3 +8,6 @@
 
 ### <img src="https://i.ya-webdesign.com/images/global-icon-png-7.png" alt="Axios" width="25px" align="center"> Axios
 [Axios](https://github.com/axios/axios) é um cliente HTTP para comunicação com o servidor.
+
+### React Navigation
+Roteamento e navegação para aplicativos [React Native](https://reactnative.dev/)
