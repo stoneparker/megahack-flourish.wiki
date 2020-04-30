@@ -6,4 +6,4 @@ React Native é uma biblioteca Javascript criada pelo Facebook. É usada para de
 ### 💅Styled-components
 
 
-### <img src="https://miro.medium.com/max/4000/0*9MuDUrkFfwXvA8J5.png" alt="Axios" width="25px" align="center"> Axios
+### 🌐 Axios
