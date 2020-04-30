@@ -1,6 +1,6 @@
 # 💻 Tecnologias do Servidor
 
-### <img src="https://cdn.worldvectorlogo.com/logos/react.svg" alt="React Native" width="25px" align="center"> Node.js
+### <img src="https://www.pngitem.com/pimgs/m/168-1680234_nodejs-logo-svg-hd-png-download.png" alt="React Native" width="25px" align="center"> Node.js
 A principal tecnologia utilizada no servidor é o [Node.js](https://nodejs.org/en/), motor de Javascript criado com o [Chrome's V8 Javascript Engine](https://v8.dev/).
 
 ### <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Typescript" width="25px" align="center"> Typescript
