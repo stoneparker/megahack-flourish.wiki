@@ -4,7 +4,7 @@
 React Native é uma biblioteca Javascript criada pelo Facebook. É usada para desenvolver aplicativos para os sistemas Android e IOS de forma nativa.
 
 ### 💅Styled-components
-Styled-components é uma biblioteca utilizada para a criação de componentes com uma estilização personalizada a partir de seus parâmetros. 
+[Styled-components](https://styled-components.com/) é uma biblioteca utilizada para a criação de componentes com uma estilização personalizada a partir de seus parâmetros. 
 
 ### 🌐 Axios
 Axios é um cliente HTTP para comunicação com o servidor.
