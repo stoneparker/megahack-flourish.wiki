@@ -176,8 +176,23 @@ Alterando um tipo de custo para um determinado usuário.
     Status: 204 No Content
 
 
+## Removendo um tipo de custo
 
-## Criando um custo
+Removendo um tipo de custo de um determinado usuário. 
+    DELETE /users/:id_user/costs_types/:id_cost_type
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_types/1
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+## Criar um custo
 
 Criando um custo para um determinado tipo de custo. 
     PUT /costs_types/:id/costs
@@ -186,20 +201,74 @@ Criando um custo para um determinado tipo de custo.
 
 | Nome | Tipo | Descrição |
 | ---- | ---- | --------- |
-| name | string | Nome da Base de Custo |
-| value | double | Valor da Base de Custo |
+| name | string | Nome do Custo |
+| date | date | Data do Custo FORMATO: DD/MM/YYYY |
+| value | double | Valor do Custo |
 
 ### Exemplo
 
 ```json
-    rote: /users/1/costs_types/1
+    rote: /costs_types/1/costs
     json: {
-        "name": "Aluguel",
-        "value": 1500.54,
+        "name": "Mercado",
+        "date": "15/03/2020",
+        "value": 500.00,
     }
 ```
 
 ### Resposta
 
-    Status: 204 No Content
+```json
+Status: 200 OK
+____________________________________________________________________
 
+{
+    "id": 1
+}
+```
+
+## Alterar um custo
+
+Alterando um custo para um determinado tipo de custo. 
+    PUT /costs_types/:id_cost_type/costs/:id_cost
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome do Custo |
+| date | date | Data do Custo FORMATO: DD/MM/YYYY |
+| value | double | Valor do Custo |
+
+### Exemplo
+
+```json
+    rote: /costs_types/1/costs/1
+    json: {
+        "name": "Mercado",
+        "date": "15/03/2020",
+        "value": 500.00,
+    }
+```
+
+### Resposta
+
+```json
+Status: 204 No Content
+```
+
+
+## Remover um custo
+
+Removendo custo de um tipo de custo. 
+    DELETE /costs_types/:id_cost_type/costs/:id_cost
+
+### Exemplo
+
+```json
+    rote: /costs_types/1/costs/1
+```
+
+### Resposta
+
+    Status: 204 No Content
