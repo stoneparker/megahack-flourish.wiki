@@ -1,11 +1,13 @@
 # API Routes
 Aqui estão listadas todas as rotas da API da aplicação
 
- # Table of contents
-## Usuário
+ # Tabela de Conteudos
 1. [Criar um Usuário](#create_user)
 2. [Editar um Usuário](#edit_user)
 3. [Criar uma Sessão](#create_session)
+4. [Criar um Tipo de Custo](#create_cost_type)
+5. [Editar um Tipo de Custo](#edit_cost_type)
+6. [Listar Tipos de Custo](#list_cost_type)
 
 ## Criar um Usuário  <a name="create_user"></a>
 
@@ -121,7 +123,47 @@ ____________________________________________________________________
 
 
 
-## Criar um tipo de custo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Criar um tipo de custo <a name="create_cost_type"></a>
 
 Criando um tipo de custo para um determinado usuário. 
     POST /users/:id/costs_types
@@ -155,9 +197,9 @@ ____________________________________________________________________
 ```
 
 
-## Alterar um tipo de custo
+## Editar um tipo de custo <a name="edit_cost_type"></a>
 
-Alterando um tipo de custo para um determinado usuário. 
+Editando um tipo de custo para um determinado usuário. 
     PUT /users/:id_user/costs_types/:id_cost_type
 
 ### Parâmetros
@@ -182,7 +224,7 @@ Alterando um tipo de custo para um determinado usuário.
     Status: 204 No Content
 
 
-## Listar tipos de custo
+## Listar tipos de custo <a name="list_cost_type"></a>
 
 Listando tipos de custo de um determinado usuário. 
     GET /users/:id_user/costs_types
@@ -212,7 +254,7 @@ ____________________________________________________________________
 ]
 ```
 
-## Remover um tipo de custo
+## Remover um tipo de custo <a name="remove_cost_type"></a>
 
 Removendo um tipo de custo de um determinado usuário. 
     DELETE /users/:id_user/costs_types/:id_cost_type
@@ -263,9 +305,9 @@ ____________________________________________________________________
 }
 ```
 
-## Alterar um custo
+## Editar um custo
 
-Alterando um custo para um determinado tipo de custo. 
+Editando um custo para um determinado tipo de custo. 
     PUT /costs_types/:id_cost_type/costs/:id_cost
 
 ### Parâmetros
@@ -424,9 +466,9 @@ ____________________________________________________________________
 ```
 
 
-## Alterar uma dívida
+## Editar uma dívida
 
-Alterando uma dívida para um determinado usuário. 
+Editando uma dívida para um determinado usuário. 
     PUT /users/:id_user/debts/:id_debts
 
 ### Parâmetros
@@ -592,9 +634,9 @@ ____________________________________________________________________
 ```
 
 
-## Alterar uma meta
+## Editar uma meta
 
-Alterando uma meta para um determinado usuário. 
+Editando uma meta para um determinado usuário. 
     PUT /users/:id_user/goals/:id_goal
 
 ### Parâmetros
