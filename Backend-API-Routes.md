@@ -219,7 +219,7 @@ Removendo um tipo de custo de um determinado usuário.
 
 ### Resposta
 
-    Status: 200 OK
+    Status: 204 No Content
 
 
 ## Criar um custo
@@ -287,7 +287,7 @@ Alterando um custo para um determinado tipo de custo.
 Status: 204 No Content
 ```
 
-## Listando um custo
+## Listar um custo
 
 Listando os custos de um tipo de custo. 
     GET /costs_types/:id_cost_type/costs
@@ -327,6 +327,340 @@ Removendo custo de um tipo de custo.
 
 ```json
     rote: /costs_types/1/costs/1
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Criar uma dívida
+
+Criando uma divida para um determinado usuário. 
+    POST /users/:id/debts
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome da Dívida |
+| value | double | Valor da Dívida |
+| interest | double | Juros da Dívida ao Mês |
+| term | date | Prazo da Dívida FORMATO: DD/MM/YYYY |
+
+### Exemplo
+
+```json
+    rote: /users/1/debts
+    json: {
+        "name": "Carro",
+        "value": 1500.54,
+        "interest": 3,
+        "term": "15/04/2024",
+    }
+```
+
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+
+{
+    "id": 1
+}
+```
+
+
+## Alterar uma dívida
+
+Alterando uma dívida para um determinado usuário. 
+    PUT /users/:id_user/debts/:id_debts
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome da Dívida |
+| value | double | Valor da Dívida |
+| interest | double | Juros da Dívida ao Mês |
+| term | date | Prazo da Dívida FORMATO: DD/MM/YYYY |
+
+### Exemplo
+
+```json
+    rote: /users/1/debts/1
+    json: {
+        "name": "Carro",
+        "value": 1500.54,
+        "interest": 3,
+        "term": "15/04/2024",
+    }
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+## Listar dívidas
+
+Listando dívidas de um determinado usuário. 
+    GET /users/:id_user/debts
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_types
+```
+
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+[
+    {
+        "id": 1,   
+        "name": "Aluguel",
+        "value": 1500.54,
+        "interest": 3,
+        "term": "15/04/2024",
+    },
+    {
+        "id": 2,   
+        "name": "Alimentação",
+        "value": 500.54,
+        "interest": 3,
+        "term": "15/04/2025",
+    },
+]
+```
+
+## Remover uma dívida
+
+Removendo uma dívida de um determinado usuário. 
+    DELETE /users/:id_user/debts/:id_debts
+
+### Exemplo
+
+```json
+    rote: /users/1/debts/1
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Criar uma meta
+
+Criando uma meta para um determinado usuário. 
+    POST /users/:id/goals
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome da Meta |
+| value | double | Valor da Meta |
+| proportion | string | Proporção da Meta (meta, metinha, metona) |
+| term | date | Prazo da Meta |
+
+### Exemplo
+
+```json
+    rote: /users/1/goals
+    json: {
+        "name": "Casa",
+        "value": 1500000,
+        "proportion": "metona",
+        "term": "24/12/2022",
+    }
+```
+
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+
+{
+    "id": 1
+}
+```
+
+
+## Alterar uma meta
+
+Alterando uma meta para um determinado usuário. 
+    PUT /users/:id_user/goals/:id_goal
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome do Tipo de Custo |
+| value | double | Valor do Tipo de Custo |
+| proportion | string | Proporção da Meta (meta, metinha, metona) |
+| term | date | Prazo da Meta |
+
+
+### Exemplo
+
+```json
+    rote: /users/1/goals/1
+    json: {
+        "name": "Casa",
+        "value": 1500000,
+        "proportion": "metona",
+        "term": "24/12/2022",
+    }
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+## Listar metas
+
+Listando metas de um determinado usuário. 
+    GET /users/:id_user/goals
+
+### Exemplo
+
+```json
+    rote: /users/1/goals
+```
+
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+[
+    {
+        "id": 1,
+        "name": "Casa",
+        "value": 1500000,
+        "proportion": "metona",
+        "term": "24/12/2022",
+    },
+    {
+        "id": 2,   
+        "name": "Casa",
+        "value": 1500000,
+        "proportion": "metona",
+        "term": "24/12/2022",
+    },
+]
+```
+
+## Remover uma meta
+
+Removendo uma meta de um determinado usuário. 
+    DELETE /users/:id_user/goals/:id_goal
+
+### Exemplo
+
+```json
+    rote: /users/1/goals/1
 ```
 
 ### Resposta
