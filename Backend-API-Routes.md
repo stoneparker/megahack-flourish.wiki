@@ -18,22 +18,30 @@ Criando um usuário com determinadas propriedades.
 | rent | double | Renda do usuário |
 
 ### Exemplo
-    Rota: /users
-    {
-        "username": "Vinicius",
-        "email": "vinicius@gmail.com",
-        "password": "123456",
-        "birth_date": "05/12/2002",
-        "genre": "M",
-        "rent": 1500.65
-    }
+
+```json
+rote: /users
+json: {
+    "username": "Vinicius",
+    "email": "vinicius@gmail.com",
+    "password": "123456",
+    "birth_date": "05/12/2002",
+    "genre": "M",
+    "rent": 1500.65
+}
+```
 
 ### Resposta
-    Status: 200 OK
-    ____________________________________________________________________
-    {
-        "id": 1
-    }
+
+```json
+Status: 200 OK
+____________________________________________________________________
+
+{
+    "id": 1
+}
+```
+
 
 
 ## Editando Usuário
@@ -53,26 +61,29 @@ Editando um usuário com determinadas propriedades.
 | rent | double | Renda do usuário |
 
 ### Exemplo
-    Rota: /users/1
-    {
-        "username": "Vinicius",
-        "email": "vinicius@gmail.com",
-        "password": "123456",
-        "birth_date": "05/12/2002",
-        "genre": "M",
-        "rent": 1500.65
-    }
+
+```json
+rote: /users/1
+json: {
+    "username": "Vinicius",
+    "email": "vinicius@gmail.com",
+    "password": "123456",
+    "birth_date": "05/12/2002",
+    "genre": "M",
+    "rent": 1500.65
+}
+```
 
 ### Resposta
+
     Status: 204 No Content
-    ____________________________________________________________________
 
 
 
 ## Criar uma Sessão
 
 Criando uma sessão que autoriza um usuário. 
-    POST /session
+    POST /sessions
 
 ### Parâmetros
 
@@ -82,17 +93,84 @@ Criando uma sessão que autoriza um usuário.
 | password | string | Senha do usuário |
 
 ### Exemplo
-    Rota: /session
-    {
-        "username": "Vinicius",
-        "password": "123456",
-    }
+
+```json
+rote: /sessions
+json: {
+    "username": "Vinicius",
+    "password": "123456",
+}
+```
 
 ### Resposta
-    Status: 200 OK
-    ____________________________________________________________________
 
-    {
-        "id": 1
+```json
+Status: 200 OK
+____________________________________________________________________
+
+{
+    "id": 1
+}
+```
+
+
+
+## Criar uma base de custo
+
+Criando uma base de custo para um determinado usuário. 
+    POST /users/:id/costs_bases
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome da Base de Custo |
+| value | double | Valor da Base de Custo |
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_bases
+    json: {
+        "name": "Aluguel",
+        "value": 1500.54,
     }
+```
 
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+
+{
+    "id": 1
+}
+```
+
+
+## Alterando uma base de custo
+
+Criando uma base de custo para um determinado usuário. 
+    PUT /users/:id_user/costs_bases/:id_cost_base
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome da Base de Custo |
+| value | double | Valor da Base de Custo |
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_bases/1
+    json: {
+        "name": "Aluguel",
+        "value": 1500.54,
+    }
+```
+
+### Resposta
+
+    Status: 204 No Content
