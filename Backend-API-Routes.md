@@ -5,9 +5,26 @@ Aqui estão listadas todas as rotas da API da aplicação
 1. [Criar um Usuário](#create_user)
 2. [Editar um Usuário](#edit_user)
 3. [Criar uma Sessão](#create_session)
+
 4. [Criar um Tipo de Custo](#create_cost_type)
 5. [Editar um Tipo de Custo](#edit_cost_type)
 6. [Listar Tipos de Custo](#list_cost_type)
+7. [Remover um Tipo de Custo](#remove_cost_type)
+
+8. [Criar um Custo](#create_cost)
+9. [Editar um Custo](#edit_cost)
+10. [Listar Custos](#list_cost)
+11. [Remover um Custo](#remove_cost)
+
+8. [Criar uma Dívida](#create_debt)
+9. [Editar uma Dívida](#edit_debt)
+10. [Listar Dívidas](#list_debt)
+11. [Remover uma Dívida](#remove_debt)
+
+8. [Criar uma Meta](#create_goal)
+9. [Editar uma Meta](#edit_goal)
+10. [Listar Metas](#list_goal)
+11. [Remover uma Meta](#remove_goal)
 
 ## Criar um Usuário  <a name="create_user"></a>
 
@@ -270,7 +287,48 @@ Removendo um tipo de custo de um determinado usuário.
     Status: 204 No Content
 
 
-## Criar um custo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Criar um custo <a name="create_cost"></a>
 
 Criando um custo para um determinado tipo de custo. 
     PUT /costs_types/:id/costs
@@ -305,7 +363,7 @@ ____________________________________________________________________
 }
 ```
 
-## Editar um custo
+## Editar um custo <a name="edit_cost"></a>
 
 Editando um custo para um determinado tipo de custo. 
     PUT /costs_types/:id_cost_type/costs/:id_cost
@@ -335,7 +393,7 @@ Editando um custo para um determinado tipo de custo.
 Status: 204 No Content
 ```
 
-## Listar um custo
+## Listar um custo <a name="list_cost"></a>
 
 Listando os custos de um tipo de custo. 
     GET /costs_types/:id_cost_type/costs
@@ -366,7 +424,7 @@ Listando os custos de um tipo de custo.
 ```
 
 
-## Remover um custo
+## Remover um custo <a name="remove_cost"></a>
 
 Removendo custo de um tipo de custo. 
     DELETE /costs_types/:id_cost_type/costs/:id_cost
@@ -428,7 +486,7 @@ Removendo custo de um tipo de custo.
 
 
 
-## Criar uma dívida
+## Criar uma dívida <a name="create_debt"></a>
 
 Criando uma divida para um determinado usuário. 
     POST /users/:id/debts
@@ -466,7 +524,7 @@ ____________________________________________________________________
 ```
 
 
-## Editar uma dívida
+## Editar uma dívida <a name="edit_debt"></a>
 
 Editando uma dívida para um determinado usuário. 
     PUT /users/:id_user/debts/:id_debts
@@ -497,7 +555,7 @@ Editando uma dívida para um determinado usuário.
     Status: 204 No Content
 
 
-## Listar dívidas
+## Listar dívidas <a name="list_debt"></a>
 
 Listando dívidas de um determinado usuário. 
     GET /users/:id_user/debts
@@ -531,7 +589,7 @@ ____________________________________________________________________
 ]
 ```
 
-## Remover uma dívida
+## Remover uma dívida <a name="remove_debt"></a>
 
 Removendo uma dívida de um determinado usuário. 
     DELETE /users/:id_user/debts/:id_debts
@@ -596,7 +654,7 @@ Removendo uma dívida de um determinado usuário.
 
 
 
-## Criar uma meta
+## Criar uma meta <a name="create_goal"></a>
 
 Criando uma meta para um determinado usuário. 
     POST /users/:id/goals
@@ -634,7 +692,7 @@ ____________________________________________________________________
 ```
 
 
-## Editar uma meta
+## Editar uma meta <a name="edit_goal"></a>
 
 Editando uma meta para um determinado usuário. 
     PUT /users/:id_user/goals/:id_goal
@@ -666,7 +724,7 @@ Editando uma meta para um determinado usuário.
     Status: 204 No Content
 
 
-## Listar metas
+## Listar metas <a name="list_goal"></a>
 
 Listando metas de um determinado usuário. 
     GET /users/:id_user/goals
@@ -700,7 +758,7 @@ ____________________________________________________________________
 ]
 ```
 
-## Remover uma meta
+## Remover uma meta <a name="remove_goal"></a>
 
 Removendo uma meta de um determinado usuário. 
     DELETE /users/:id_user/goals/:id_goal
