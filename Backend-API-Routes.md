@@ -115,22 +115,22 @@ ____________________________________________________________________
 
 
 
-## Criar uma base de custo
+## Criar um tipo de custo
 
-Criando uma base de custo para um determinado usuário. 
-    POST /users/:id/costs_bases
+Criando um tipo de custo para um determinado usuário. 
+    POST /users/:id/costs_types
 
 ### Parâmetros
 
 | Nome | Tipo | Descrição |
 | ---- | ---- | --------- |
-| name | string | Nome da Base de Custo |
-| value | double | Valor da Base de Custo |
+| name | string | Nome do Tipo de Custo |
+| value | double | Valor do Tipo de Custo |
 
 ### Exemplo
 
 ```json
-    rote: /users/1/costs_bases
+    rote: /users/1/costs_types
     json: {
         "name": "Aluguel",
         "value": 1500.54,
@@ -149,10 +149,38 @@ ____________________________________________________________________
 ```
 
 
-## Alterando uma base de custo
+## Alterando um tipo de custo
 
-Criando uma base de custo para um determinado usuário. 
-    PUT /users/:id_user/costs_bases/:id_cost_base
+Alterando um tipo de custo para um determinado usuário. 
+    PUT /users/:id_user/costs_types/:id_cost_type
+
+### Parâmetros
+
+| Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
+| name | string | Nome do Tipo de Custo |
+| value | double | Valor do Tipo de Custo |
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_types/1
+    json: {
+        "name": "Aluguel",
+        "value": 1500.54,
+    }
+```
+
+### Resposta
+
+    Status: 204 No Content
+
+
+
+## Criando um custo
+
+Criando um custo para um determinado tipo de custo. 
+    PUT /costs_types/:id/costs
 
 ### Parâmetros
 
@@ -164,7 +192,7 @@ Criando uma base de custo para um determinado usuário.
 ### Exemplo
 
 ```json
-    rote: /users/1/costs_bases/1
+    rote: /users/1/costs_types/1
     json: {
         "name": "Aluguel",
         "value": 1500.54,
@@ -174,3 +202,4 @@ Criando uma base de custo para um determinado usuário.
 ### Resposta
 
     Status: 204 No Content
+
