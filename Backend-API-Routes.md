@@ -9,6 +9,7 @@ Cria um usuário com determinadas propriedades.
 ### Parâmetros
 
 | Nome | Tipo | Descrição |
+| ---- | ---- | --------- |
 | name | string | Nome do usuário |
 | email | string | Email do usuário |
 | password | string | Senha do usuário |
