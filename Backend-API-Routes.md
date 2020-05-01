@@ -1,7 +1,13 @@
 # API Routes
 Aqui estão listadas todas as rotas da API da aplicação
 
-## Criar um Usuário
+ # Table of contents
+## Usuário
+1. [Criar um Usuário](#create_user)
+2. [Editar um Usuário](#edit_user)
+3. [Criar uma Sessão](#create_session)
+
+## Criar um Usuário  <a name="create_user"></a>
 
 Criando um usuário com determinadas propriedades. 
     POST /users
@@ -44,7 +50,7 @@ ____________________________________________________________________
 
 
 
-## Editar um Usuário
+## Editar um Usuário <a name="edit_user"></a>
 
 Editando um usuário com determinadas propriedades. 
     PUT /users/:id
@@ -80,7 +86,7 @@ json: {
 
 
 
-## Criar uma Sessão
+## Criar uma Sessão <a name="create_session"></a>
 
 Criando uma sessão que autoriza um usuário. 
     POST /sessions
