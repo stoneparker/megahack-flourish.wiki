@@ -8,28 +8,28 @@ Usuário
 3. [Criar uma Sessão](#create_session)
 
 Tipo de Custo
-4. [Criar um Tipo de Custo](#create_cost_type)
-5. [Editar um Tipo de Custo](#edit_cost_type)
-6. [Listar Tipos de Custo](#list_cost_type)
-7. [Remover um Tipo de Custo](#remove_cost_type)
+1. [Criar um Tipo de Custo](#create_cost_type)
+2. [Editar um Tipo de Custo](#edit_cost_type)
+3. [Listar Tipos de Custo](#list_cost_type)
+4. [Remover um Tipo de Custo](#remove_cost_type)
 
 Custo 
-8. [Criar um Custo](#create_cost)
-9. [Editar um Custo](#edit_cost)
-10. [Listar Custos](#list_cost)
-11. [Remover um Custo](#remove_cost)
+1. [Criar um Custo](#create_cost)
+2. [Editar um Custo](#edit_cost)
+3. [Listar Custos](#list_cost)
+4. [Remover um Custo](#remove_cost)
 
 Dívida 
-8. [Criar uma Dívida](#create_debt)
-9. [Editar uma Dívida](#edit_debt)
-10. [Listar Dívidas](#list_debt)
-11. [Remover uma Dívida](#remove_debt)
+1. [Criar uma Dívida](#create_debt)
+2. [Editar uma Dívida](#edit_debt)
+3. [Listar Dívidas](#list_debt)
+4. [Remover uma Dívida](#remove_debt)
 
 Meta
-8. [Criar uma Meta](#create_goal)
-9. [Editar uma Meta](#edit_goal)
-10. [Listar Metas](#list_goal)
-11. [Remover uma Meta](#remove_goal)
+1. [Criar uma Meta](#create_goal)
+2. [Editar uma Meta](#edit_goal)
+3. [Listar Metas](#list_goal)
+4. [Remover uma Meta](#remove_goal)
 
 ## Criar um Usuário  <a name="create_user"></a>
 
