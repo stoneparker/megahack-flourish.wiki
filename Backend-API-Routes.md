@@ -1,7 +1,7 @@
 # API Routes
 Aqui estão listadas todas as rotas da API da aplicação
 
-## Criando Usuário
+## Criar um Usuário
 
 Criando um usuário com determinadas propriedades. 
     POST /users
@@ -44,7 +44,7 @@ ____________________________________________________________________
 
 
 
-## Editando Usuário
+## Editar um Usuário
 
 Editando um usuário com determinadas propriedades. 
     PUT /users/:id
@@ -149,7 +149,7 @@ ____________________________________________________________________
 ```
 
 
-## Alterando um tipo de custo
+## Alterar um tipo de custo
 
 Alterando um tipo de custo para um determinado usuário. 
     PUT /users/:id_user/costs_types/:id_cost_type
@@ -176,7 +176,37 @@ Alterando um tipo de custo para um determinado usuário.
     Status: 204 No Content
 
 
-## Removendo um tipo de custo
+## Listar tipos de custo
+
+Listando tipos de custo de um determinado usuário. 
+    GET /users/:id_user/costs_types
+
+### Exemplo
+
+```json
+    rote: /users/1/costs_types
+```
+
+### Resposta
+
+```json
+Status: 200 OK
+____________________________________________________________________
+[
+    {
+        "id": 1,   
+        "name": "Aluguel",
+        "value": 1500.54,
+    },
+    {
+        "id": 2,   
+        "name": "Alimentação",
+        "value": 500.54,
+    },
+]
+```
+
+## Remover um tipo de custo
 
 Removendo um tipo de custo de um determinado usuário. 
     DELETE /users/:id_user/costs_types/:id_cost_type
@@ -189,7 +219,7 @@ Removendo um tipo de custo de um determinado usuário.
 
 ### Resposta
 
-    Status: 204 No Content
+    Status: 200 OK
 
 
 ## Criar um custo
@@ -257,6 +287,36 @@ Alterando um custo para um determinado tipo de custo.
 Status: 204 No Content
 ```
 
+## Listando um custo
+
+Listando os custos de um tipo de custo. 
+    GET /costs_types/:id_cost_type/costs
+
+### Exemplo
+
+```json
+    rote: /costs_types/1/costs
+```
+
+### Resposta
+
+```json
+    [
+    {
+        "id": 1,
+        "name": "Mercado",
+        "date": "15/03/2020",
+        "value": 500.00,
+    },
+    {
+        "id": 2,
+        "name": "Mercado",
+        "date": "27/03/2020",
+        "value": 100.00,
+    }
+    ]
+```
+
 
 ## Remover um custo
 
@@ -272,3 +332,4 @@ Removendo custo de um tipo de custo.
 ### Resposta
 
     Status: 204 No Content
+
