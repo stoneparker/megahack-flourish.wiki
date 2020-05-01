@@ -2,34 +2,34 @@
 Aqui estão listadas todas as rotas da API da aplicação
 
  # Tabela de Conteudos
-Usuário 
-1. [Criar um Usuário](#create_user)
-2. [Editar um Usuário](#edit_user)
-3. [Criar uma Sessão](#create_session)
+1. Usuário 
+    1. [Criar um Usuário](#create_user)
+    2. [Editar um Usuário](#edit_user)
+    3. [Criar uma Sessão](#create_session)
 
-Tipo de Custo
-1. [Criar um Tipo de Custo](#create_cost_type)
-2. [Editar um Tipo de Custo](#edit_cost_type)
-3. [Listar Tipos de Custo](#list_cost_type)
-4. [Remover um Tipo de Custo](#remove_cost_type)
+2. Tipo de Custo
+    1. [Criar um Tipo de Custo](#create_cost_type)
+    2. [Editar um Tipo de Custo](#edit_cost_type)
+    3. [Listar Tipos de Custo](#list_cost_type)
+    4. [Remover um Tipo de Custo](#remove_cost_type)
 
-Custo 
-1. [Criar um Custo](#create_cost)
-2. [Editar um Custo](#edit_cost)
-3. [Listar Custos](#list_cost)
-4. [Remover um Custo](#remove_cost)
+3. Custo 
+    1. [Criar um Custo](#create_cost)
+    2. [Editar um Custo](#edit_cost)
+    3. [Listar Custos](#list_cost)
+    4. [Remover um Custo](#remove_cost)
 
-Dívida 
-1. [Criar uma Dívida](#create_debt)
-2. [Editar uma Dívida](#edit_debt)
-3. [Listar Dívidas](#list_debt)
-4. [Remover uma Dívida](#remove_debt)
+4. Dívida 
+    1. [Criar uma Dívida](#create_debt)
+    2. [Editar uma Dívida](#edit_debt)
+    3. [Listar Dívidas](#list_debt)
+    4. [Remover uma Dívida](#remove_debt)
 
-Meta
-1. [Criar uma Meta](#create_goal)
-2. [Editar uma Meta](#edit_goal)
-3. [Listar Metas](#list_goal)
-4. [Remover uma Meta](#remove_goal)
+5. Meta
+    1. [Criar uma Meta](#create_goal)
+    2. [Editar uma Meta](#edit_goal)
+    3. [Listar Metas](#list_goal)
+    4. [Remover uma Meta](#remove_goal)
 
 ## Criar um Usuário  <a name="create_user"></a>
 
