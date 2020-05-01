@@ -22,7 +22,7 @@ Cria um usuário com determinadas propriedades.
 
 Status: 200 OK
 
----
+***
 
 {
     "id": 1
