@@ -19,7 +19,7 @@ Cria um usuário com determinadas propriedades.
 
 ### Resposta
     Status: 200 OK
-***
+    ---------------------
     {
         "id": 1
     }
