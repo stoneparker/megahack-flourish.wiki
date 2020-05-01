@@ -2,25 +2,30 @@
 Aqui estão listadas todas as rotas da API da aplicação
 
  # Tabela de Conteudos
+Usuário 
 1. [Criar um Usuário](#create_user)
 2. [Editar um Usuário](#edit_user)
 3. [Criar uma Sessão](#create_session)
 
+Tipo de Custo
 4. [Criar um Tipo de Custo](#create_cost_type)
 5. [Editar um Tipo de Custo](#edit_cost_type)
 6. [Listar Tipos de Custo](#list_cost_type)
 7. [Remover um Tipo de Custo](#remove_cost_type)
 
+Custo 
 8. [Criar um Custo](#create_cost)
 9. [Editar um Custo](#edit_cost)
 10. [Listar Custos](#list_cost)
 11. [Remover um Custo](#remove_cost)
 
+Dívida 
 8. [Criar uma Dívida](#create_debt)
 9. [Editar uma Dívida](#edit_debt)
 10. [Listar Dívidas](#list_debt)
 11. [Remover uma Dívida](#remove_debt)
 
+Meta
 8. [Criar uma Meta](#create_goal)
 9. [Editar uma Meta](#edit_goal)
 10. [Listar Metas](#list_goal)
