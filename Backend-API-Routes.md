@@ -18,8 +18,14 @@ Cria um usuário com determinadas propriedades.
 | rent | double | Renda do usuário |
 
 ### Resposta
-    Status: 200 OK
-    ---
-    {
-        "id": 1
-    }
+```
+
+Status: 200 OK
+
+---
+
+{
+    "id": 1
+}
+
+```
