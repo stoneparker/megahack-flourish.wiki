@@ -4,7 +4,7 @@
 [React Native](https://reactnative.dev/) é uma biblioteca Javascript criada pelo Facebook. É usada para desenvolver aplicativos para os sistemas Android e IOS de forma nativa.
 
 ### <img src="https://reactnavigation.org/img/spiro.svg" alt="Axios" width="25px" align="center"> React Navigation
-Roteamento e navegação para aplicativos [React Native](https://reactnative.dev/)
+Roteamento e navegação para aplicativos [React Native](https://reactnative.dev/). Neste projeto, utilizamos apenas navegação Stack.
 
 ### 💅Styled-components
 [Styled-components](https://styled-components.com/) é uma biblioteca utilizada para a criação de componentes com uma estilização personalizada a partir de seus parâmetros. 
