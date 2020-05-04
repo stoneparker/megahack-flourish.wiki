@@ -11,3 +11,6 @@ Roteamento e navegação para aplicativos [React Native](https://reactnative.dev
 
 ### <img src="https://i.ya-webdesign.com/images/global-icon-png-7.png" alt="Axios" width="25px" align="center"> Axios
 [Axios](https://github.com/axios/axios) é um cliente HTTP para comunicação com o servidor.
+
+### <img src="https://lh3.googleusercontent.com/Bn-9LhsZ1P0z-ob_4pwvTF3aucymAzk6uqG7QIPkM7oo_ADkF1TJu_zJdxJswpkfU3Y" alt="Axios" width="25px" align="center"> Axios
+[Axios](https://github.com/axios/axios) é um cliente HTTP para comunicação com o servidor.
